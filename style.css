@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+}
+
+
+nav {
+  background: #369f31; 
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 18px;
+  color: black;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+
+.container {
+  padding: 40px;
+  flex: 1; 
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.hero {
+  height: 400px;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.services {
+  display: flex;
+  justify-content: space-between;
+}
+
+.service-box {
+  width: 22%;
+  text-align: center;
+}
+
+.service-box img {
+  height: 200px;
+  margin-bottom: 10px;
+  border-radius: 8px; 
+}
+
+
+.about {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.about-img {
+  width: 45%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-text {
+  width: 55%;
+}
+
+.about-header h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  color: #d39031; 
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 35px;
+  display: block;
+}
+
+.about-content h3 {
+  border-left: 5px solid #ecf88f; 
+  padding-left: 15px;
+  margin: 25px 0 10px 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.about-content p {
+  line-height: 1.8;
+  color: #555;
+  font-size: 15.5px;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+
+.role-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.role-main-title {
+  background: #ecf88f;
+  padding: 15px 30px;
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 50px;
+  border-radius: 6px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+}
+
+.role-row {
+  display: flex;
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.role-label {
+  width: 280px;
+  font-weight: bold;
+  color: #333;
+  flex-shrink: 0;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.role-explanation {
+  line-height: 2;
+  color: #444;
+  font-size: 16px;
+  text-align: justify;
+}
+
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  width: 100%;
+  clear: both;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px;
+  }
+  
+  nav a {
+    margin: 5px 10px;
+  }
+
+  .about, .role-row, .services {
+    flex-direction: column;
+  }
+
+  .about-img, .about-text, .service-box, .role-label {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .role-label {
+    border-left: 4px solid #6bbdcf;
+    padding-left: 10px;
+  }
+}
